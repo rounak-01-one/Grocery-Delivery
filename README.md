@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛒 GreenCart - On-Demand Grocery Delivery Platform
+# 🛒 InstaCart - On-Demand Grocery Delivery Platform
 
 An end-to-end, enterprise-grade grocery delivery platform engineered with **React 19**, **Node.js**, **Express 5**, **Prisma ORM**, **PostgreSQL (Neon)**, **Inngest**, **Stripe**, and **Leaflet Maps**. Featuring three specialized user experiences: **Customer Storefront**, **Store Admin Portal**, and **Delivery Rider Logistics System**.
 
@@ -13,12 +13,13 @@ An end-to-end, enterprise-grade grocery delivery platform engineered with **Reac
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL_Neon-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://neon.tech/)
 [![Inngest](https://img.shields.io/badge/Inngest-Background_Jobs-blueviolet?style=for-the-badge)](https://www.inngest.com/)
 [![Stripe](https://img.shields.io/badge/Stripe-Payments-635BFF?style=for-the-badge&logo=stripe&logoColor=white)](https://stripe.com/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-success?style=for-the-badge&logo=vercel)](https://grocery-delivery-b429-eta.vercel.app/)
 
 ---
 
 ### 🌐 Live Application
-> **🚀 Live Demo Link:** **`[Coming Soon - Live Link Will Be Updated Here]`**  
-> *(Live deployment link will be posted here once hosted.)*
+> **🚀 Live Demo Website:** **[grocery-delivery-b429-eta.vercel.app](https://grocery-delivery-b429-eta.vercel.app/)**  
+> *(Fully deployed and interactive on Vercel)*
 
 ---
 
@@ -51,7 +52,7 @@ An end-to-end, enterprise-grade grocery delivery platform engineered with **Reac
 
 ## 🌟 Overview
 
-**GreenCart** is a modern full-stack web application that replicates the fast, seamless experience of modern quick-commerce grocery services (like Instacart or Blinkit). It bridges customers, grocery store administrators, and delivery riders in real time:
+**InstaCart** is a modern full-stack web application that replicates the fast, seamless experience of modern quick-commerce grocery services (like Instacart or Blinkit). It bridges customers, grocery store administrators, and delivery riders in real time:
 
 - **Customers** can browse organic groceries across categories, filter products, manage their cart, save delivery addresses with pin-point coordinates, check out securely via Stripe or Cash on Delivery, and watch their delivery rider arrive on an interactive live map.
 - **Administrators** have a unified control center for catalog inventory, low-stock warnings, order processing, and delivery partner fleet management.
